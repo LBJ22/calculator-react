@@ -1,0 +1,118 @@
+:root {
+  --output-background : black;
+  --output-main : white;
+  --output-history : rgba(0, 255, 182, 0.7);
+
+  --button-main : rgba(0, 255, 182, 0.1);
+  --button-main-hover : rgba(0, 255, 182, 0.15);
+
+  --button-operator : rgba(0, 255, 182, 0.3);
+  --button-operator-hover : rgba(0, 255, 182, 0.35);
+
+  --button-equals: rgba(0, 255, 182, 0.6);
+  --button-equals-hover : rgba(0, 255, 182, 0.65);
+}
+
+* {
+  box-sizing : border-box;
+}
+
+body {
+  background-color : #c8c8c8;
+}
+
+/* App styling */
+.App {
+  display : flex;
+  flex-direction : column;
+  justify-content : center;
+  align-items : center;
+  margin-top : 5vh;
+}
+
+/* calculator container styling */
+.calculatorContainer {
+  display : grid;
+  grid-template-rows : 2fr 3fr;
+  height : 90vh;
+  width : 25vw;
+  border : none;
+  border-radius : 10px;
+  background-color : var(--output-background);
+}
+
+/* output container styling */
+.outputContainer {
+  display : grid;
+  grid-template-rows : 1fr 2fr;
+  border : none;
+  background-color : var(--output-background);
+  border-top-left-radius : 10px;
+  border-top-right-radius : 10px;
+  padding-right : 20px; 
+  text-align : right;
+}
+.currentInput {
+  color : var(--output-main);
+  font-size : 34px;
+  font-weight : 600;
+}
+.history {
+  color : var(--output-history);
+  font-size : 20px;
+  font-weight : 600;
+}
+
+/* buttons container styling */
+.buttonsContainer {
+  display : grid;
+  grid-template-columns : repeat(4, 1fr);
+  grid-template-rows : repeat(5, 1fr);
+  border : none;
+}
+/* span two styling */
+.spanTwo {
+  grid-column : span 2;
+}
+/* button styling */
+button {
+  cursor : pointer;
+  background-color : var(--button-main);
+  font-weight : 500;
+  font-size : 20px;
+  color : white;
+  border : none;
+}
+button:hover {
+  background-color : var(--button-main-hover);
+}
+button:active {
+  background-color : var(--button-main);
+}
+
+.operator {
+  background-color : var(--button-operator);
+  font-size : 30px;
+}
+.operator:hover {
+  background-color : var(--button-operator-hover);
+}
+.operator:active {
+  background-color : var(--button-operator);
+}
+
+.bottomRight {
+  border-bottom-right-radius : 10px;
+  background-color : var(--button-equals);
+  color : white;
+  font-size : 30px;
+}
+.bottomRight:hover {
+  background-color : var(--button-equals-hover);
+}
+.bottomRight:active {
+  background-color : var(--button-equals);
+}
+.bottomLeft {
+  border-bottom-left-radius : 10px;
+}
